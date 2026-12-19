@@ -14,7 +14,7 @@ I started this class with very little coding experience and ended up creating my
 
 Evidence 1 — Posted review: Evidence1.png
 
-Evidence 2 — CS110 Discord share: Discord.png
+Evidence 2 — CS110 Discord share: Evidence2.png
 
 GitHub folder: https://github.com/Kon-6/ShareTheSignal/tree/main/ExtraCredit/share-the-signal
 
